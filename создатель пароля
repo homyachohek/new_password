@@ -1,0 +1,9 @@
+import random 
+print ("Создатель пароля")
+numbers ="1234567890"
+simvol = "$@#₽&%-_=?!*"
+slova = "ABCDEFGH"
+slova_lower = slova.lower()
+all_password = numbers+slova+slova_lower+simvol
+password = "".join(random.choice(all_password)for x in range(15))
+print ("Ваш пароль:", password)
